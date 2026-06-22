@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
+import { LangSwitcher } from "@/components/LangSwitcher";
 import { LOCATIONS } from "@/lib/locations";
 
 const MENU = [
@@ -118,6 +119,8 @@ export function Footer() {
                   </svg>
                 </SocialIcon>
               </div>
+
+              <LangSwitcher />
             </div>
           </div>
 

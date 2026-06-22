@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { useLocale } from "@/components/LocaleProvider";
 
 const NAV = [
   { label: "Shop", href: "#shop" },
@@ -12,6 +13,8 @@ const NAV = [
 ];
 
 export function Header() {
+  const { t } = useLocale();
+  const hero = t.hero;
   const headerRef = useRef<HTMLElement>(null);
   const [pastHeader, setPastHeader] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -94,7 +97,7 @@ export function Header() {
             className="fixed inset-x-0 bottom-0 z-50 border-t border-border bg-bg/95 px-5 pt-4 backdrop-blur-md pb-[max(1rem,env(safe-area-inset-bottom))] lg:hidden"
           >
             <a href="#locations" className="btn-solid w-full justify-center">
-              Order To Go →
+              {hero.ctaPrimary}
             </a>
           </motion.div>
         )}
@@ -131,7 +134,7 @@ export function Header() {
                 transition={{ delay: 0.4 }}
                 className="btn-solid mt-10 inline-flex"
               >
-                Order To Go →
+                {hero.ctaPrimary}
               </motion.a>
             </div>
           </motion.div>

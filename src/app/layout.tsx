@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import { OpeningReveal } from "@/components/OpeningReveal";
+import { LocaleProvider } from "@/components/LocaleProvider";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -33,7 +34,9 @@ export default function RootLayout({
       className={`${cormorant.variable} ${inter.variable} h-full scroll-smooth antialiased`}
     >
       <body className="min-h-full">
-        <OpeningReveal>{children}</OpeningReveal>
+        <OpeningReveal>
+          <LocaleProvider>{children}</LocaleProvider>
+        </OpeningReveal>
       </body>
     </html>
   );

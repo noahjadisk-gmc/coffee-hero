@@ -469,6 +469,52 @@ body {
   margin-top: 1.25rem;
 }
 
+.footer-lang {
+  margin-top: 2rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.footer-lang-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.5rem;
+}
+
+.footer-lang-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-lang-sep {
+  font-size: 13px;
+  color: var(--border);
+  user-select: none;
+}
+
+.footer-lang-btn {
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--coffee);
+  background: none;
+  border: none;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.footer-lang-btn:hover {
+  color: var(--espresso);
+}
+
+.footer-lang-btn--active {
+  color: var(--espresso);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+
 .footer-social-icon {
   display: inline-flex;
 }

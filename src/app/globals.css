@@ -413,3 +413,530 @@ body {
     font-size: 15px;
   }
 }
+
+/* Footer — Cafecito-style */
+.footer-grid {
+  display: grid;
+  gap: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1.05fr 1fr 1.15fr 0.85fr;
+    gap: 2.5rem;
+  }
+}
+
+.footer-mark {
+  font-size: clamp(4.5rem, 10vw, 7rem);
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+}
+
+.footer-brand-col {
+  display: flex;
+  min-height: 18rem;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.footer-label {
+  margin-bottom: 1rem;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--coffee);
+}
+
+.footer-contact-email {
+  display: inline-block;
+  font-size: 14px;
+  color: var(--text);
+  transition: opacity 0.2s ease;
+}
+
+.footer-contact-email:hover {
+  opacity: 0.65;
+}
+
+.footer-social-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.footer-social-icon {
+  display: inline-flex;
+}
+
+.footer-accordion {
+  list-style: none;
+}
+
+.footer-accordion-trigger {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 0;
+  text-align: left;
+  font-size: 14px;
+  color: var(--text);
+  transition: opacity 0.2s ease;
+}
+
+.footer-accordion-trigger:hover {
+  opacity: 0.65;
+}
+
+.footer-chevron {
+  display: inline-block;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--coffee);
+  transition: transform 0.2s ease;
+}
+
+.footer-chevron-open {
+  transform: rotate(90deg);
+}
+
+.footer-accordion-panel {
+  padding: 0 0 1rem 1.35rem;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--coffee);
+}
+
+.footer-accordion-panel p + p {
+  margin-top: 0.2rem;
+}
+
+.footer-inline-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--espresso);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-hours {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-company {
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.footer-menu-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-menu-link {
+  font-size: 14px;
+  color: var(--text);
+  transition: opacity 0.2s ease;
+}
+
+.footer-menu-link:hover {
+  opacity: 0.65;
+}
+
+.footer-copyright {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 1023px) {
+  .footer-menu-col {
+    min-height: auto;
+  }
+}
+
+/* Shop — Cafecito bestsellers */
+.shop-bestsellers-title {
+  margin-bottom: 2.5rem;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.shop-carousel-wrap {
+  position: relative;
+}
+
+.shop-carousel {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 0.25rem;
+}
+
+.shop-carousel-arrow {
+  position: absolute;
+  top: 38%;
+  z-index: 2;
+  display: none;
+  height: 2.5rem;
+  width: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--coffee);
+  transition: opacity 0.2s ease;
+}
+
+.shop-carousel-arrow:hover {
+  opacity: 0.55;
+}
+
+@media (min-width: 768px) {
+  .shop-carousel-arrow {
+    display: flex;
+  }
+
+  .shop-carousel-arrow-left {
+    left: -0.25rem;
+  }
+
+  .shop-carousel-arrow-right {
+    right: -0.25rem;
+  }
+
+  .shop-carousel {
+    padding-inline: 2.25rem;
+  }
+}
+
+.shop-product-card {
+  flex: 0 0 min(78vw, 320px);
+  scroll-snap-align: start;
+}
+
+@media (min-width: 768px) {
+  .shop-product-card {
+    flex-basis: calc(50% - 0.75rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .shop-product-card {
+    flex-basis: calc(33.333% - 1rem);
+  }
+}
+
+.shop-product-media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.shop-sold-out {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: color-mix(in srgb, var(--surface) 35%, transparent);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.shop-product-body {
+  padding-top: 1.1rem;
+}
+
+.shop-product-category {
+  margin-bottom: 0.35rem;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--coffee);
+}
+
+.shop-product-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--text);
+  transition: opacity 0.2s ease;
+}
+
+.shop-product-title:hover {
+  opacity: 0.65;
+}
+
+.shop-product-price {
+  margin-top: 0.35rem;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.shop-product-desc {
+  margin-top: 0.5rem;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--coffee);
+}
+
+.shop-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 11rem;
+  background: var(--muted);
+  padding: 0.95rem 2.5rem;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--espresso);
+  transition: opacity 0.2s ease;
+}
+
+.shop-cta-btn:hover {
+  opacity: 0.88;
+}
+
+/* Opening reveal intro */
+.opening-reveal {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f4ef;
+  background: var(--bg, #f7f4ef);
+  pointer-events: all;
+  animation: opening-reveal-exit 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.95s
+    forwards;
+}
+
+@keyframes opening-reveal-exit {
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+.opening-reveal__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 1.5rem;
+}
+
+.opening-reveal__mark {
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: #1f1a17;
+  color: var(--espresso, #1f1a17);
+  animation: opening-mark-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes opening-mark-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.opening-reveal__eyebrow {
+  margin-top: 0.65rem;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #5f5a54;
+  color: var(--coffee, #5f5a54);
+  animation: opening-eyebrow-in 0.35s cubic-bezier(0.22, 1, 0.36, 1) 0.12s
+    forwards;
+  opacity: 0;
+}
+
+@keyframes opening-eyebrow-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.opening-reveal__track {
+  position: relative;
+  width: min(180px, 52vw);
+  height: 2px;
+  margin-top: 1.35rem;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--coffee, #5f5a54) 22%, transparent);
+}
+
+.opening-reveal__fill {
+  position: absolute;
+  inset: 0;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: #17110e;
+  background: var(--cta, #17110e);
+  animation: opening-pour 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards;
+}
+
+@keyframes opening-pour {
+  to {
+    transform: scaleX(1);
+  }
+}
+
+body.intro-active {
+  overflow: hidden;
+}
+
+body.intro-active .hero-reveal {
+  opacity: 0;
+}
+
+/* Hero entrance after intro */
+body.intro-played .hero-reveal {
+  animation: hero-reveal-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body.intro-played .hero-reveal--delay-1 {
+  animation-delay: 0.08s;
+}
+
+body.intro-played .hero-reveal--delay-2 {
+  animation-delay: 0.16s;
+}
+
+@keyframes hero-reveal-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-reveal,
+  .opening-reveal__mark,
+  .opening-reveal__eyebrow,
+  .opening-reveal__fill,
+  body.intro-played .hero-reveal {
+    animation: none !important;
+  }
+
+  .opening-reveal__eyebrow {
+    opacity: 1;
+  }
+}
+
+/* Location showcase — Why section */
+.location-showcase-track {
+  scroll-snap-type: x mandatory;
+}
+
+.location-showcase-card {
+  width: min(78vw, 320px);
+  scroll-snap-align: start;
+}
+
+@media (min-width: 768px) {
+  .location-showcase-card {
+    width: auto;
+    scroll-snap-align: none;
+  }
+}
+
+.location-showcase-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.location-showcase-media {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.location-showcase-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 35%,
+    color-mix(in srgb, var(--espresso) 72%, transparent) 100%
+  );
+  transition: opacity 0.35s ease;
+}
+
+.location-showcase-link:hover .location-showcase-overlay {
+  opacity: 0.92;
+}
+
+.location-showcase-copy {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 1;
+  padding: 1.35rem 1.25rem 1.5rem;
+  color: #fff;
+}
+
+.location-showcase-area {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, #fff 72%, transparent);
+}
+
+.location-showcase-title {
+  margin-top: 0.45rem;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(1.35rem, 2.5vw, 1.65rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.location-showcase-teaser {
+  margin-top: 0.45rem;
+  font-size: 13px;
+  line-height: 1.45;
+  color: color-mix(in srgb, #fff 82%, transparent);
+}

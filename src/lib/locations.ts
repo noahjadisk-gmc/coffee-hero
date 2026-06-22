@@ -7,6 +7,8 @@ export type Location = {
   lng: number;
   notes: string[];
   hours: { weekdays: string; weekend: string };
+  area: string;
+  teaser: string;
 };
 
 export const LOCATIONS: Location[] = [
@@ -19,6 +21,8 @@ export const LOCATIONS: Location[] = [
     lng: 4.87231,
     notes: ["Takeaway only"],
     hours: { weekdays: "7:30 – 16:30", weekend: "8:00 – 17:00" },
+    area: "Amsterdam Zuid",
+    teaser: "Quick takeaway on Willemsparkweg",
   },
   {
     address: "Olympiaplein 111",
@@ -29,6 +33,8 @@ export const LOCATIONS: Location[] = [
     lng: 4.87487,
     notes: [],
     hours: { weekdays: "7:30 – 16:30", weekend: "8:00 – 17:00" },
+    area: "Olympiaplein",
+    teaser: "Your neighbourhood morning stop",
   },
   {
     address: "Buitenveldertselaan 98",
@@ -39,5 +45,7 @@ export const LOCATIONS: Location[] = [
     lng: 4.86834,
     notes: ["Seating inside with takeaway", "Laptop-free café"],
     hours: { weekdays: "7:30 – 16:30", weekend: "8:00 – 17:00" },
+    area: "Buitenveldert",
+    teaser: "Sit down, slow down, stay a while",
   },
 ];
